@@ -28,6 +28,7 @@ A drag-and-drop pipeline builder built with React and FastAPI, allowing users to
 
 ## 📁 Project Structure
 
+```
 frontend_technical_assessment/
 ├── frontend/
 │   ├── src/
@@ -48,6 +49,7 @@ frontend_technical_assessment/
 │   └── package.json
 └── backend/
     └── main.py
+```
 
 ## ⚙️ Installation & Setup
 
